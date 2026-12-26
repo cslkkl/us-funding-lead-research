@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/brand/icon.png" alt="us-funding-lead-research" width="88" height="88">
+
 # us-funding-lead-research
 
 **从 SEC Form D 全量数据里，筛出「刚拿到钱、又可能要买外部服务」的美国公司。**
@@ -15,6 +17,10 @@
 `15,952 条申报` → `1,184 家科技公司` → `150 家候选` → `103 个实名负责人`
 
 </div>
+
+<p align="center">
+  <img src="docs/brand/hero.webp" alt="us-funding-lead-research — 从融资申报里筛出值得联系的公司（意象插画）" width="100%">
+</p>
 
 ---
 

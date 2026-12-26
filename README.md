@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/brand/icon.png" alt="us-funding-lead-research — 放大镜里的翠绿新芽与金色星芒" width="96" height="96">
+</p>
+
 <div align="center">
 
 # us-funding-lead-research
